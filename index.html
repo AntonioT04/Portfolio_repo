@@ -1,182 +1,481 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 	<head>
-		<title>Portfolio</title>
-		<link href = "style.css" rel = "stylesheet">
 		<meta charset="UTF-8" />
-		<meta name = "viewport" content="width=device-width, initial-scale=1.0">
-		<link rel = "stylesheet" href = "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
-		<script src="https://kit.fontawesome.com/ccbd4d6bc1.js" crossorigin="anonymous"></script>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="description" content="Antonio Thornton - Software Developer Portfolio. Specializing in full-stack development with expertise in Django, React, Java, and more.">
+		<meta name="keywords" content="Software Developer, Web Developer, Antonio Thornton, Full Stack Developer">
+		<meta name="author" content="Antonio Thornton">
+		<title>Antonio Thornton | Software Developer</title>
+		<link href="style.css" rel="stylesheet">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-		<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Roboto:wght@300&display=swap" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
 	</head>
-	<body id = "home">
+	<body id="home">
+		<!-- Scroll Progress Bar -->
+		<div class="scroll-progress" id="scroll-progress"></div>
+
+		<!-- Navigation -->
 		<header class="main-header">
 			<div class="logo">
-			  <a href="#"> Antonio Thornton</a>
+			  <a href="#home" aria-label="Home">AT</a>
 			</div>
-		
-			<input type="checkbox" class="menu-btn" id="menu-btn">
-			<label for="menu-btn" class="menu-icon">
+
+			<input type="checkbox" class="menu-btn" id="menu-btn" aria-label="Toggle menu">
+			<label for="menu-btn" class="menu-icon" aria-label="Menu">
 			  <span class="menu-icon__line"></span>
 			</label>
-		
-			<ul class="nav-links">
-			  <li class="nav-link">
-				<a href="#about">About</a>
-			  </li>
-			  <li class="nav-link">
-				<a href="#skills">Skills</a>
-			  </li>
-			  <li class="nav-link">
-				<a href="#projects">Projects</a>
-			  </li>
-			  <li class="nav-link">
-				<a href="#contact">Contact</a>
-			  </li>
-			  <li class="nav-link">
-				<a href="https://docs.google.com/document/d/1GTGRcsNvVVZ7E5p9wpukKvQX8EhH3cFScjJMJKZZ9VE/edit?usp=sharing" target = "_blank">Resume</a>
-			  </li>
-			</ul>
-		  </header>
-		<div class = "container1">
-			<h1 class = "name" >Antonio Thornton</h1>
-			<h2 class = "job-d" >Software Developer</h2>
-		</div>
-		<div id = "about" class="about-info">
-			<h1 class = "reveal">About Me</h1>
-			<p class = "reveal">My name is Antonio Thornton and I am from Bruce, Mississippi where I graduated from Bruce High School with honors and decided to take my talents to Base Camp Coding Academy to pursue a software development career. I currently live in Madison, Mississippi where I am a Software Developer at C Spire. Some of my hobbies include playing and watching sports, spending time with friends and family, and going to the gym in my free time.</p>
-			<div class = "skills" id = "skills">
-				<h1 class = "reveal" >Skills</h1>
-				<center class = "reveal">
-					<i class="fa-solid fa-leaf"></i>
-					<i class="fa-brands fa-html5"></i>
-					<i class="fa-brands fa-css3-alt"></i>
-					<i class="fa-brands fa-square-js"></i>
-					
-					
-					<br>
-					<img src = "images/django.png">
-					<i class="fa-brands fa-bootstrap"></i>
-					<i class="fa-brands fa-git-alt"></i>
-					<i class="fa-brands fa-python"></i>
-					
-					<br>
-					<img src = "images/sql_img.png">
-					<i class="fa-brands fa-ubuntu"></i>
-					<img src = "images/java.png">
 
-					<br>
-					<i class="fa-brands fa-react"></i>
-					<i class="fa-brands fa-node-js"></i>
-					<i class="fa-brands fa-linux"></i>
-					
-					
-				</center>
-				<h1 class = "hh3" id = "projects">Projects</h1>
-				
-				
-			</div>
-		</div>
-		
-		
-		<div  class = "projects">
-			<h1>This is a list of the projects I've done so far from most recent to oldest</h1>
-			<div class = "image2 reveal">
-				<img class = "image_2 " src = "images/ritzy.png" alt = "Ritzy Roo's Cookie Website">
-				<div class= "image_overlay2" >
-					<div class = "project_title">Ritzy Roo's (Cookie Website)</div>
-					<p class = "project_desc">
-						This project was made for a baker who sold cookies. Using Django, HTML/CSS, and Javascript, it lets the users view all available cookies, and make purchases while lettings the admin add or remove cookies.
-					</p>
-					<a href="https://github.com/AntonioT04/RitzyRoos/tree/final" target = "_blank"> Website Files</a>
-				</div>	
-			</div>
-			<div class = "image reveal">
-				<img class = "image_" src = "images/payroll.png" alt = "Payroll">
-				<div class= "image_overlay" >
-					<div class = "project_title">Alpha Automation (Payroll System)</div>
-					<p class = "project_desc">
-						For this project, my group created a CRUD application for managing an employee payroll system using Java and SQL. The features include adding an employee, creating and add an employee payroll, show employees, and delete employee.
-					</p>
-					<a href="https://github.com/AntonioT04/payroll_app" target = "_blank">Payroll App Files</a>
-				</div>	
-			</div>
-			<div class = "image2 reveal">
-				<img class = "image_2 " src = "images/jukebox.png" alt = "Jukebox (Music Player)">
-				<div class= "image_overlay2" >
-					<div class = "project_title">Jukebox (Music Player)</div>
-					<p class = "project_desc">
-						For this project we created a music player using javascript, html, and css. Here you can play and shuffle through any of the provided songs.
-					</p>
-					<a href="https://isaiah0205.github.io/Jukebox/" target = "_blank"> Website</a>
-				</div>	
-			</div>
-			<div class = "image reveal">
-				<img class = "image_" src = "images/calendar.png" alt = "Calendar">
-				<div class= "image_overlay" >
-					<div class = "project_title">Calendar</div>
-					<p class = "project_desc">
-						For one of my unit projects, me and my group created a calendar using django. The features include navigating through every month while being able to create and edit an event.
-					</p>
-					<a href="https://github.com/AntonioT04/Calendar" target = "_blank">Calendar Files</a>
-				</div>	
-			</div>
-			<div class = "image2 reveal">
-				<img class = "image_2 " src = "images/charity.png" alt = "Fictional Charity">
-				<div class= "image_overlay2" >
-					<div class = "project_title">Fictional Charity</div>
-					<p class = "project_desc">
-						For this project we had to come up with a fictional charity. This project was made with HTML, SCSS, and a little of Javascript. This was also my first time using these languages.
-					</p>
-					<a href="https://antoniot04.github.io/FCharity/" target = "_blank"> Website</a>
-				</div>	
-			</div>
-			<div class = "image reveal">
-				<img class = "image_" src = "images/luka.png" alt = "Basketball">
-				<div class= "image_overlay" >
-					<div class = "project_title">NBA Arcade Game</div>
-					<p class = "project_desc">
-						Using only python, I created a game where you can choose 1 player from any of the 10 provided teams starting 5 to play against your opponent. Once you both have chosen a player the game begins and whoever gets to 21 points first wins.
-					</p>
-					<a href="https://github.com/AntonioT04/NBA-Arcade-Game" target = "_blank">Game Files</a>
-				</div>	
-			</div>
-			
-			
-			
-
-		</div>
-		<footer class="footer3" id = "contact">
-			<div class="container">
-			  <div class="col1">
-				<a href="#" class="brand">Antonio Thornton</a>
-			  </div>
-			 
-			  <div class="col3">
-				<ul class="media-icons">
-					<li>
-						<a href="https://github.com/AntonioT04" target = "_blank">
-						  <i class="fab fa-github"></i>
-						</a>
-					  </li>
-					  <li>
-						<a href="mailto:antoniothornton01@gmail.com" target="_blank">
-						  <i class="fab fa-google"></i>
-						</a>
-					  </li>
-					  <li>
-						<a href="https://www.linkedin.com/in/antonio-thornton-879128242" target = "_blank">
-						  <i class="fab fa-linkedin"></i>
-						</a>
-					  </li>
+			<nav>
+				<ul class="nav-links">
+				  <li class="nav-link">
+					<a href="#about">About</a>
+				  </li>
+				  <li class="nav-link">
+					<a href="#skills">Skills</a>
+				  </li>
+				  <li class="nav-link">
+					<a href="#projects">Projects</a>
+				  </li>
+				  <li class="nav-link">
+					<a href="#contact">Contact</a>
+				  </li>
+				  <li class="nav-link">
+					<a href="https://docs.google.com/document/d/1GTGRcsNvVVZ7E5p9wpukKvQX8EhH3cFScjJMJKZZ9VE/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Resume</a>
+				  </li>
 				</ul>
-			  </div>
+			</nav>
+		</header>
+
+		<!-- Hero Section -->
+		<section class="hero-section">
+			<div class="hero-background">
+				<div class="gradient-bg"></div>
+				<div class="particles" id="particles"></div>
+			</div>
+			<div class="hero-content">
+				<div class="hero-text reveal">
+					<p class="hero-greeting">Hi, I'm</p>
+					<h1 class="hero-name">Antonio Thornton</h1>
+					<h2 class="hero-title">
+						<span class="typing-text">Software Developer</span>
+					</h2>
+					<p class="hero-description">
+						Crafting elegant solutions through clean code and innovative thinking
+					</p>
+					<div class="hero-cta">
+						<a href="#projects" class="btn btn-primary">View My Work</a>
+						<a href="#contact" class="btn btn-secondary">Get In Touch</a>
+					</div>
+				</div>
+				<div class="scroll-indicator">
+					<div class="mouse">
+						<div class="wheel"></div>
+					</div>
+					<p>Scroll Down</p>
+				</div>
+			</div>
+		</section>
+		<!-- About Section -->
+		<section id="about" class="about-section">
+			<div class="container">
+				<div class="section-header reveal">
+					<h2 class="section-title">About Me</h2>
+					<div class="title-underline"></div>
+				</div>
+				<div class="about-content reveal">
+					<div class="about-text">
+						<p class="about-intro">
+							Hello! I'm <strong>Antonio Thornton</strong>, a passionate Software Developer based in Madison, Mississippi.
+						</p>
+						<p>
+							I graduated from Bruce High School with honors and pursued my passion for technology at Base Camp Coding Academy.
+							Today, I work as a Software Developer on the Billing Automation team at <strong>C Spire</strong>, where I build scalable solutions, internal web pages, and automated processes to turn ideas into reality.
+						</p>
+						<p>
+							My journey in software development has equipped me with a diverse skill set spanning front-end and back-end technologies.
+							I'm driven by problem-solving and continuously learning new technologies to stay at the forefront of the industry.
+						</p>
+						<p>
+							When I'm not coding, you'll find me playing or watching sports, spending quality time with friends and family, or staying active at the gym.
+						</p>
+						<div class="about-stats">
+							<div class="stat-item reveal">
+								<div class="stat-number" data-target="15">0</div>
+								<div class="stat-label">Technologies</div>
+							</div>
+							<div class="stat-item reveal">
+								<div class="stat-number" data-target="6">0</div>
+								<div class="stat-label">Projects Completed</div>
+							</div>
+							<div class="stat-item reveal">
+								<div class="stat-number" data-target="100">0</div>
+								<div class="stat-label">Commits This Year</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Skills Section -->
+		<section id="skills" class="skills-section">
+			<div class="container">
+				<div class="section-header reveal">
+					<h2 class="section-title">Skills & Technologies</h2>
+					<div class="title-underline"></div>
+				</div>
+				<div class="skills-grid">
+					<div class="skill-category reveal">
+						<h3 class="category-title">Frontend</h3>
+						<div class="skill-items">
+							<div class="skill-item">
+								<i class="fa-brands fa-html5"></i>
+								<span>HTML5</span>
+								<div class="skill-bar">
+									<div class="skill-progress" data-progress="90"></div>
+								</div>
+							</div>
+							<div class="skill-item">
+								<i class="fa-brands fa-css3-alt"></i>
+								<span>CSS3/SCSS</span>
+								<div class="skill-bar">
+									<div class="skill-progress" data-progress="85"></div>
+								</div>
+							</div>
+							<div class="skill-item">
+								<i class="fa-brands fa-square-js"></i>
+								<span>JavaScript</span>
+								<div class="skill-bar">
+									<div class="skill-progress" data-progress="85"></div>
+								</div>
+							</div>
+							<div class="skill-item">
+								<i class="fa-brands fa-react"></i>
+								<span>React</span>
+								<div class="skill-bar">
+									<div class="skill-progress" data-progress="80"></div>
+								</div>
+							</div>
+							<div class="skill-item">
+								<i class="fa-brands fa-bootstrap"></i>
+								<span>Bootstrap</span>
+								<div class="skill-bar">
+									<div class="skill-progress" data-progress="85"></div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="skill-category reveal">
+						<h3 class="category-title">Backend</h3>
+						<div class="skill-items">
+							<div class="skill-item">
+								<i class="fa-brands fa-python"></i>
+								<span>Python</span>
+								<div class="skill-bar">
+									<div class="skill-progress" data-progress="85"></div>
+								</div>
+							</div>
+							<div class="skill-item">
+								<i class="fa-solid fa-leaf"></i>
+								<span>Django</span>
+								<div class="skill-bar">
+									<div class="skill-progress" data-progress="80"></div>
+								</div>
+							</div>
+							<div class="skill-item">
+								<i class="fa-brands fa-node-js"></i>
+								<span>Node.js</span>
+								<div class="skill-bar">
+									<div class="skill-progress" data-progress="75"></div>
+								</div>
+							</div>
+							<div class="skill-item">
+								<i class="fa-brands fa-java"></i>
+								<span>Java</span>
+								<div class="skill-bar">
+									<div class="skill-progress" data-progress="80"></div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="skill-category reveal">
+						<h3 class="category-title">Tools & Others</h3>
+						<div class="skill-items">
+							<div class="skill-item">
+								<i class="fa-brands fa-git-alt"></i>
+								<span>Git</span>
+								<div class="skill-bar">
+									<div class="skill-progress" data-progress="85"></div>
+								</div>
+							</div>
+							<div class="skill-item">
+								<i class="fa-solid fa-database"></i>
+								<span>SQL</span>
+								<div class="skill-bar">
+									<div class="skill-progress" data-progress="80"></div>
+								</div>
+							</div>
+							<div class="skill-item">
+								<i class="fa-solid fa-robot"></i>
+								<span>UiPath</span>
+								<div class="skill-bar">
+									<div class="skill-progress" data-progress="80"></div>
+								</div>
+							</div>
+							<div class="skill-item">
+								<i class="fa-brands fa-linux"></i>
+								<span>Linux</span>
+								<div class="skill-bar">
+									<div class="skill-progress" data-progress="75"></div>
+								</div>
+							</div>
+							<div class="skill-item">
+								<i class="fa-brands fa-ubuntu"></i>
+								<span>Ubuntu</span>
+								<div class="skill-bar">
+									<div class="skill-progress" data-progress="75"></div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- Projects Section -->
+		<section id="projects" class="projects-section">
+			<div class="container">
+				<div class="section-header reveal">
+					<h2 class="section-title">Featured Projects</h2>
+					<div class="title-underline"></div>
+					<p class="section-subtitle">A showcase of my recent work</p>
+				</div>
+				<div class="projects-grid">
+					<div class="project-card reveal">
+						<div class="project-image">
+							<img src="images/ritzy.png" alt="Ritzy Roo's Cookie Website">
+							<div class="project-overlay">
+								<a href="https://github.com/AntonioT04/RitzyRoos/tree/final" target="_blank" rel="noopener noreferrer" class="project-link">
+									<i class="fa-brands fa-github"></i>
+								</a>
+							</div>
+						</div>
+						<div class="project-content">
+							<div class="project-tags">
+								<span class="tag">Django</span>
+								<span class="tag">JavaScript</span>
+								<span class="tag">HTML/CSS</span>
+							</div>
+							<h3 class="project-title">Ritzy Roo's Cookie Website</h3>
+							<p class="project-description">
+								E-commerce platform for a local baker, featuring product catalog, shopping cart functionality, and admin panel for inventory management.
+							</p>
+							<a href="https://github.com/AntonioT04/RitzyRoos/tree/final" target="_blank" rel="noopener noreferrer" class="project-btn">
+								View Project <i class="fa-solid fa-arrow-right"></i>
+							</a>
+						</div>
+					</div>
+
+					<div class="project-card reveal">
+						<div class="project-image">
+							<img src="images/payroll.png" alt="Alpha Automation Payroll System">
+							<div class="project-overlay">
+								<a href="https://github.com/AntonioT04/payroll_app" target="_blank" rel="noopener noreferrer" class="project-link">
+									<i class="fa-brands fa-github"></i>
+								</a>
+							</div>
+						</div>
+						<div class="project-content">
+							<div class="project-tags">
+								<span class="tag">Java</span>
+								<span class="tag">SQL</span>
+								<span class="tag">CRUD</span>
+							</div>
+							<h3 class="project-title">Alpha Automation Payroll System</h3>
+							<p class="project-description">
+								Full-featured payroll management system with employee tracking, payroll processing, and comprehensive CRUD operations.
+							</p>
+							<a href="https://github.com/AntonioT04/payroll_app" target="_blank" rel="noopener noreferrer" class="project-btn">
+								View Project <i class="fa-solid fa-arrow-right"></i>
+							</a>
+						</div>
+					</div>
+
+					<div class="project-card reveal">
+						<div class="project-image">
+							<img src="images/jukebox.png" alt="Jukebox Music Player">
+							<div class="project-overlay">
+								<a href="https://isaiah0205.github.io/Jukebox/" target="_blank" rel="noopener noreferrer" class="project-link">
+									<i class="fa-solid fa-external-link-alt"></i>
+								</a>
+							</div>
+						</div>
+						<div class="project-content">
+							<div class="project-tags">
+								<span class="tag">JavaScript</span>
+								<span class="tag">HTML5</span>
+								<span class="tag">CSS3</span>
+							</div>
+							<h3 class="project-title">Jukebox Music Player</h3>
+							<p class="project-description">
+								Interactive music player with shuffle functionality, playlist management, and responsive audio controls.
+							</p>
+							<a href="https://isaiah0205.github.io/Jukebox/" target="_blank" rel="noopener noreferrer" class="project-btn">
+								View Live <i class="fa-solid fa-arrow-right"></i>
+							</a>
+						</div>
+					</div>
+
+					<div class="project-card reveal">
+						<div class="project-image">
+							<img src="images/calendar.png" alt="Django Calendar Application">
+							<div class="project-overlay">
+								<a href="https://github.com/AntonioT04/Calendar" target="_blank" rel="noopener noreferrer" class="project-link">
+									<i class="fa-brands fa-github"></i>
+								</a>
+							</div>
+						</div>
+						<div class="project-content">
+							<div class="project-tags">
+								<span class="tag">Django</span>
+								<span class="tag">Python</span>
+								<span class="tag">SQLite</span>
+							</div>
+							<h3 class="project-title">Calendar Application</h3>
+							<p class="project-description">
+								Full-featured calendar system with event creation, editing capabilities, and month navigation functionality.
+							</p>
+							<a href="https://github.com/AntonioT04/Calendar" target="_blank" rel="noopener noreferrer" class="project-btn">
+								View Project <i class="fa-solid fa-arrow-right"></i>
+							</a>
+						</div>
+					</div>
+
+					<div class="project-card reveal">
+						<div class="project-image">
+							<img src="images/charity.png" alt="Fictional Charity Website">
+							<div class="project-overlay">
+								<a href="https://antoniot04.github.io/FCharity/" target="_blank" rel="noopener noreferrer" class="project-link">
+									<i class="fa-solid fa-external-link-alt"></i>
+								</a>
+							</div>
+						</div>
+						<div class="project-content">
+							<div class="project-tags">
+								<span class="tag">HTML</span>
+								<span class="tag">SCSS</span>
+								<span class="tag">JavaScript</span>
+							</div>
+							<h3 class="project-title">Fictional Charity Website</h3>
+							<p class="project-description">
+								My first web development project - a responsive charity website built with modern HTML5, SCSS, and vanilla JavaScript.
+							</p>
+							<a href="https://antoniot04.github.io/FCharity/" target="_blank" rel="noopener noreferrer" class="project-btn">
+								View Live <i class="fa-solid fa-arrow-right"></i>
+							</a>
+						</div>
+					</div>
+
+					<div class="project-card reveal">
+						<div class="project-image">
+							<img src="images/luka.png" alt="NBA Arcade Game">
+							<div class="project-overlay">
+								<a href="https://github.com/AntonioT04/NBA-Arcade-Game" target="_blank" rel="noopener noreferrer" class="project-link">
+									<i class="fa-brands fa-github"></i>
+								</a>
+							</div>
+						</div>
+						<div class="project-content">
+							<div class="project-tags">
+								<span class="tag">Python</span>
+								<span class="tag">Game Dev</span>
+							</div>
+							<h3 class="project-title">NBA Arcade Game</h3>
+							<p class="project-description">
+								Text-based basketball game featuring 10 NBA teams, player selection, and competitive gameplay mechanics built entirely in Python.
+							</p>
+							<a href="https://github.com/AntonioT04/NBA-Arcade-Game" target="_blank" rel="noopener noreferrer" class="project-btn">
+								View Project <i class="fa-solid fa-arrow-right"></i>
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- Contact Section -->
+		<section id="contact" class="contact-section">
+			<div class="container">
+				<div class="section-header reveal">
+					<h2 class="section-title">Let's Connect</h2>
+					<div class="title-underline"></div>
+					<p class="section-subtitle">I'm always open to new opportunities and collaborations</p>
+				</div>
+				<div class="contact-content reveal">
+					<div class="contact-info">
+						<div class="contact-item">
+							<div class="contact-icon">
+								<i class="fa-solid fa-envelope"></i>
+							</div>
+							<div class="contact-details">
+								<h3>Email</h3>
+								<a href="mailto:antoniothornton01@gmail.com">antoniothornton01@gmail.com</a>
+							</div>
+						</div>
+						<div class="contact-item">
+							<div class="contact-icon">
+								<i class="fa-solid fa-map-marker-alt"></i>
+							</div>
+							<div class="contact-details">
+								<h3>Location</h3>
+								<p>Madison, Mississippi</p>
+							</div>
+						</div>
+						<div class="contact-item">
+							<div class="contact-icon">
+								<i class="fa-solid fa-briefcase"></i>
+							</div>
+							<div class="contact-details">
+								<h3>Current Role</h3>
+								<p>Software Developer at C Spire</p>
+							</div>
+						</div>
+					</div>
+					<div class="social-links">
+						<a href="https://github.com/AntonioT04" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+							<i class="fab fa-github"></i>
+							<span>GitHub</span>
+						</a>
+						<a href="https://www.linkedin.com/in/antonio-thornton-879128242" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+							<i class="fab fa-linkedin"></i>
+							<span>LinkedIn</span>
+						</a>
+						<a href="mailto:antoniothornton01@gmail.com" class="social-link" aria-label="Email">
+							<i class="fab fa-google"></i>
+							<span>Email</span>
+						</a>
+						<a href="https://docs.google.com/document/d/1GTGRcsNvVVZ7E5p9wpukKvQX8EhH3cFScjJMJKZZ9VE/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Resume">
+							<i class="fa-solid fa-file-pdf"></i>
+							<span>Resume</span>
+						</a>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Footer -->
+		<footer class="footer">
+			<div class="container">
+				<div class="footer-content">
+					<p>&copy; 2026 Antonio Thornton. Built with passion and code.</p>
+					<button id="back-to-top" class="back-to-top" aria-label="Back to top">
+						<i class="fa-solid fa-arrow-up"></i>
+					</button>
+				</div>
 			</div>
 		</footer>
-		<script src= "script.js"></script>
-		<script>
-		</script>
+
+		<script src="script.js"></script>
 	</body>
 </html>
